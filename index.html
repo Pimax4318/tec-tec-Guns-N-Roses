@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guns N' Roses</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="bg-black text-white p-4">
+        <div class="container text-center">
+            <img src="images.jpg" alt="Logo do Guns N' Roses" class="img-fluid mb-3" style="max-width: 300px;">
+            <h1 class="display-4 text-uppercase">Guns N' Roses</h1>
+            <nav class="d-flex justify-content-center">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link text-warning" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link text-warning" href="#membros">Membros</a></li>
+                    <li class="nav-item"><a class="nav-link text-warning" href="#galeria">Galeria</a></li>
+                    <li class="nav-item"><a class="nav-link text-warning" href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <section id="sobre" class="mb-5">
+            <h2 class="text-center text-danger">Sobre a Banda</h2>
+            <p>Guns N' Roses é uma banda de rock americana formada em 1985 em Los Angeles, Califórnia. A banda é conhecida por suas músicas icônicas, como "Sweet Child o' Mine", "Welcome to the Jungle" e "November Rain". Combinando elementos de hard rock, punk e blues, a banda se tornou um dos maiores nomes do rock mundial.</p>
+            <p>O álbum de estreia da banda, "Appetite for Destruction", lançado em 1987, se tornou um dos álbuns de rock mais vendidos de todos os tempos, com mais de 30 milhões de cópias vendidas em todo o mundo. A banda passou por várias mudanças de formação ao longo dos anos, mas Axl Rose, o vocalista, sempre foi o principal membro e a força criativa por trás da banda.</p>
+            <p>Guns N' Roses é famosa por suas performances ao vivo energéticas e por sua habilidade de misturar diferentes estilos musicais, o que a tornou uma das bandas mais influentes da história do rock.</p>
+            <img src="images2.jpg" alt="Banda Guns N' Roses" class="img-fluid rounded">
+        </section>
+
+        <section id="membros" class="mb-5">
+            <h2 class="text-center text-danger">Membros da Banda</h2>
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <img src="transferir.jpg" alt="Axl Rose" class="img-fluid rounded-circle mb-2" style="max-width: 200px;">
+                    <h3 class="text-warning">Axl Rose</h3>
+                    <p>Vocalista e fundador da banda, conhecido por sua voz poderosa e presença de palco carismática.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <img src="transferir (1).jpg" alt="Slash" class="img-fluid rounded-circle mb-2" style="max-width: 200px;">
+                    <h3 class="text-warning">Slash</h3>
+                    <p>Guitarrista principal, famoso por seus solos icônicos e seu estilo de tocar guitarra.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <img src="transferir (2).jpg" alt="Duff McKagan" class="img-fluid rounded-circle mb-2" style="max-width: 200px;">
+                    <h3 class="text-warning">Duff McKagan</h3>
+                    <p>Baixista e compositor, conhecido por seu estilo de tocar e suas contribuições para as letras da banda.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="mb-5">
+            <h2 class="text-center text-danger">Galeria</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="images4.jpg" alt="Guns N' Roses ao vivo" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Ao Vivo 1</h5>
+                            <p class="card-text">Uma performance incrível da banda em um dos seus shows.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="images (5).jpg" alt="Guns N' Roses ao vivo" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Ao Vivo 2</h5>
+                            <p class="card-text">A energia do público e da banda em um show memorável.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="images (8).jpg" alt="Guns N' Roses ao vivo" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Ao Vivo 3</h5>
+                            <p class="card-text">Um momento épico durante uma apresentação ao vivo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2 class="text-center text-danger">Entre em Contato</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="nome" class="form-label">Nome</label>
+                    <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Digite seu email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="mensagem" class="form-label">Mensagem</label>
+                    <textarea class="form-control" id="mensagem" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-danger">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-black text-white text-center p-3">
+        <p>&copy; 2023 Guns N' Roses. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
